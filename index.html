@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Q2 Seatwork 2</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                <img src="Logo.png" alt="OBMC Logo" height="55">
+                OBMC
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mynavbar">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mynavbar">
+
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Our School</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hours">Office Hours</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#enrollment">Enroll Now</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Welcome Section -->
+    <section class="welcome-section text-center" id="home">
+
+        <div class="welcome-content">
+            <h1>Welcome to OBMC!</h1>
+
+            <p>A Diamond Legacy of Learning</p>
+
+            <a href="#enrollment" class="btn btn-light btn-lg mt-3">
+                Enroll Now
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- About Our School -->
+    <section class="container mt-5 mb-5" id="about">
+
+        <h1 class="section-title text-center">Our School</h1>
+
+        <p class="text-center school-description">
+            Welcome to Operation Brotherhood Montessori Center!
+            We are dedicated to providing quality education and
+            helping students develop their knowledge, skills, and values.
+            Discover our school and become part of our learning community.
+        </p>
+
+        <!-- School Image Carousel -->
+        <div id="schoolCarousel" class="carousel slide shadow rounded mt-4"
+            data-bs-ride="carousel" data-bs-interval="3000">
+
+            <div class="carousel-inner rounded">
+
+                <div class="carousel-item active">
+                    <img src="school1.jpg" class="d-block w-100"
+                        alt="OBMC School Building">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="school2.jpg" class="d-block w-100"
+                        alt="OBMC Campus">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="school3.jpg" class="d-block w-100"
+                        alt="OBMC School">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="school4.jpg" class="d-block w-100"
+                        alt="OBMC School Courtyard">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="school5.jpg" class="d-block w-100"
+                        alt="OBMC Building">
+                </div>
+
+            </div>
+
+            <!-- Previous Button -->
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#schoolCarousel" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <!-- Next Button -->
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#schoolCarousel" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Office Hours Table -->
+    <section class="container mt-5 mb-5" id="hours">
+
+        <h2 class="section-title text-center mb-4">
+            School Office Hours
+        </h2>
+
+        <div class="table-responsive shadow rounded">
+
+            <table class="table table-striped table-bordered text-center mb-0">
+
+                <thead class="table-primary">
+                    <tr>
+                        <th>Day</th>
+                        <th>Office Hours</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Monday</td>
+                        <td>8:00 AM – 4:00 PM</td>
+                        <td>Registrar's Office</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>8:00 AM – 4:00 PM</td>
+                        <td>Accounting Office</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>8:00 AM – 4:00 PM</td>
+                        <td>Guidance Office</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thursday</td>
+                        <td>8:00 AM – 4:00 PM</td>
+                        <td>Principal's Office</td>
+                    </tr>
+
+                    <tr>
+                        <td>Friday</td>
+                        <td>8:00 AM – 3:00 PM</td>
+                        <td>Admin Office</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+
+    <!-- Enrollment Form -->
+    <section class="container mt-5 mb-5" id="enrollment">
+
+        <h1 class="section-title text-center mb-3">
+            <img src="Logo.png" alt="OBMC Logo" height="65">
+            OBMC Student Enrollment Form
+        </h1>
+
+        <p class="text-center mb-4">
+            Fill out the form below to enroll for the upcoming school year.
+        </p>
+
+        <form class="enrollment-box shadow p-4 rounded">
+
+            <!-- Student Information -->
+            <h2 class="form-heading mb-3">
+                Student Information
+            </h2>
+
+            <div class="row mb-3">
+
+                <div class="col-md-6">
+                    <label for="firstName" class="form-label">
+                        First Name
+                    </label>
+
+                    <input type="text" class="form-control"
+                        id="firstName" placeholder="John" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="lastName" class="form-label">
+                        Last Name
+                    </label>
+
+                    <input type="text" class="form-control"
+                        id="lastName" placeholder="Doe" required>
+                </div>
+
+            </div>
+
+
+            <div class="row mb-3">
+
+                <div class="col-md-4">
+                    <label for="birthDate" class="form-label">
+                        Birth Date
+                    </label>
+
+                    <input type="date" class="form-control"
+                        id="birthDate" required>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="gender" class="form-label">
+                        Gender
+                    </label>
+
+                    <select class="form-select" id="gender" required>
+                        <option value="">Select...</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="gradeLevel" class="form-label">
+                        Grade Level
+                    </label>
+
+                    <select class="form-select" id="gradeLevel" required>
+                        <option value="">Select...</option>
+                        <option>Grade 7</option>
+                        <option>Grade 8</option>
+                        <option>Grade 9</option>
+                        <option>Grade 10</option>
+                        <option>Grade 11</option>
+                        <option>Grade 12</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- Contact Details -->
+            <h2 class="form-heading mb-3">
+                Contact Details
+            </h2>
+
+            <div class="mb-3">
+
+                <label for="email" class="form-label">
+                    Email Address
+                </label>
+
+                <input type="email" class="form-control"
+                    id="email" placeholder="student@example.com" required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="contactNumber" class="form-label">
+                    Contact Number
+                </label>
+
+                <input type="tel" class="form-control"
+                    id="contactNumber" placeholder="0912-345-6789" required>
+
+            </div>
+
+
+            <!-- Other Information -->
+            <h2 class="form-heading mb-3">
+                Other Information
+            </h2>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Mode of Learning
+                </label>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio"
+                        name="modeLearning" id="online" value="Online">
+
+                    <label class="form-check-label" for="online">
+                        Online
+                    </label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio"
+                        name="modeLearning" id="faceToFace"
+                        value="Face-to-Face">
+
+                    <label class="form-check-label" for="faceToFace">
+                        Face-to-Face
+                    </label>
+                </div>
+
+            </div>
+
+
+            <!-- Agreement -->
+            <div class="mb-4">
+
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox"
+                        id="agreeTerms" required>
+
+                    <label class="form-check-label" for="agreeTerms">
+                        I confirm that the information provided is true and complete.
+                    </label>
+                </div>
+
+            </div>
+
+
+            <!-- Submit Button -->
+            <div class="text-center">
+
+                <button type="submit" class="btn btn-primary btn-lg">
+                    Submit Enrollment
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="text-center text-white p-3 mt-5">
+        <p class="mb-0">
+            &copy; 2026 OBMC Student Enrollment Page |
+            Tehnoor Kaur | 9-Emerald
+        </p>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
